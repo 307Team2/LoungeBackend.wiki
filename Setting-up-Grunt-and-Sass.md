@@ -7,7 +7,7 @@ Install grunt and the command line interface globally on your computer and insta
 ```
 npm install -g grunt
 npm install -g grunt-cli
-npm install --dev
+npm install
 ```
 
 In a new terminal window (from the LoungeWeb directory) run grunt watch and keep it running. It will listen for whenever a change has been made to the .scss files and compile them into application.css
